@@ -143,4 +143,4 @@ docs/                  Architecture, API, data model, agent guide, walkthrough
 - Scores and gates come from LLM judgments, so results vary by model and run. The DQS is a structured heuristic, not a validated predictor of outcomes.
 - The provider model lists in `src/config/llm_providers.ts` are fixed and need manual updates as vendors release new models.
 - There is no CI pipeline in the repo yet. Lint and typecheck run through a local pre-commit hook (`.githooks/pre-commit`).
-- `scripts/workflow.ts` imports `src/runner`, which is not in the repo, so there is no working CLI runner yet. Workflows run through the UI or `POST /api/workflow/run`.
+- There is no CLI runner. Workflows run through the UI or `POST /api/workflow/run`.
